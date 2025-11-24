@@ -30,3 +30,11 @@ uv run fastapi deploy
 
 - [FastAPI Documentation](https://fastapi.tiangolo.com)
 - [FastAPI Cloud](https://fastapicloud.com)
+
+
+## Freely adapted for educational purposes from:
+[Lecture 6. Starting with FastAPI | Fundamentals of Backend Development with AI | 2025 Sergiy Tytenko, PhD | Software Development](https://www.youtube.com/watch?v=eHpOn3cxNc4)
+
+
+## Googgle
+[Google Gemini](https://www.google.com/search?q=&sourceid=chrome&ie=UTF-8&udm=50&aep=48&cud=0&qsubts=1763986016233)
