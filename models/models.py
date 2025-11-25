@@ -9,7 +9,11 @@ from pydantic import BaseModel, Field, PositiveInt
 class Home(BaseModel):
     id: PositiveInt
     city: str = Field(
-        default="Kyiv",
-        min_length=1,
-        max_length=20,
+        default="Milan", min_length=1, max_length=20, description="City where current residence is set at."
     )
+
+
+class HomeOut(BaseModel):
+    id: int
+    city: str
+    active: bool
